@@ -1,0 +1,22 @@
+# Conservative local LoRA fine-tuning config for MacBook Pro M4 Pro (24 GB unified memory)
+model: mlx-community/Qwen2.5-3B-Instruct-4bit
+data_dir: data
+adapter_path: adapters/qwen25-3b-roadguard-lora
+
+# Training hyperparameters
+batch_size: 1
+max_seq_length: 512
+num_layers: 8
+iters: 20
+learning_rate: 1.0e-5
+steps_per_report: 5
+steps_per_eval: 10
+save_every: 10
+seed: 42
+
+# Dataset split sizes (synthetic dataset for pipeline validation only)
+dataset:
+  synthetic_notice: "SYNTHETIC DATA — does not demonstrate real-world road safety accuracy."
+  train_ratio: 0.7
+  valid_ratio: 0.15
+  test_ratio: 0.15

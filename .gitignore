@@ -1,0 +1,36 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+*.local.env
+
+# Runtime data & generated media
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights & training artifacts
+models/*
+!models/.gitkeep
+adapters/*
+!adapters/.gitkeep
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.bin
+yolo11n.pt
+
+# macOS
+.DS_Store
